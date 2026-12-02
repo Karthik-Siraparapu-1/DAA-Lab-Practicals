@@ -63,6 +63,4 @@ DAA-Lab-Practicals/
 
 **Karthik Siraparapu**
 
-## License
 
-Add a license here if you want to make the repository reuse policy clear.
